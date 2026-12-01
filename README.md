@@ -34,7 +34,7 @@ Cada entrada do `manifest.json` e cada `artefatos/<slug>/metadata.json` têm: `s
 
 ## Como compartilhar
 
-Somente pela skill `/padroes-bu:compartilhar-artefato` do plugin `padroes-bu`, que roda o checklist de higienização, grava os metadados, atualiza o `manifest.json` e abre um **pull request**. A `main` é protegida: sem push direto e sem force push. A tech lead revisa e faz o merge, e o deploy ocorre depois do merge.
+Somente pela skill `/bu-padroes:compartilhar-artefato` do plugin `bu-padroes`, que roda o checklist de higienização, grava os metadados, atualiza o `manifest.json` e abre um **pull request**. A `main` é protegida: sem push direto e sem force push. A tech lead revisa e faz o merge, e o deploy ocorre depois do merge.
 
 ## Regras
 
